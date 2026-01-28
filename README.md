@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ExpenseAI - AI-Powered Expense Tracker
 
 A production-ready, full-stack expense tracking application with artificial intelligence-driven insights, smart categorization, and predictive analytics.
@@ -356,3 +357,6 @@ For issues or questions, please create an issue in the repository.
 ---
 
 **Built with ❤️ for smarter expense management**
+=======
+# ExpenseTrackerAI
+>>>>>>> main
